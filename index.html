@@ -3,6 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-776239723"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-776239723');
+  </script>
   <title>ขายที่ดินเปล่า 23.1 ตารางวา ย่านนิพัทธ์สงเคราะห์ 2 หาดใหญ่ สงขลา</title>
   <meta name="description" content="ขายที่ดินเปล่า 23.1 ตารางวา โฉนดเลขที่ 60999 ซอยนิพัทธ์สงเคราะห์ 2 ซอย 5/2 อ.หาดใหญ่ จ.สงขลา ไฟฟ้า ประปาพร้อม ไม่ติดจำนอง ใกล้โรงพยาบาลหาดใหญ่ ราคาตามตลาด ต่อรองได้ สอบถามทางไลน์ kulsoft">
   <meta name="robots" content="index, follow">
@@ -122,6 +130,14 @@
     }
     ['copyBtn', 'copyBtn2'].forEach(function (i) {
       document.getElementById(i).addEventListener('click', function () { copyLine(this); });
+    });
+  </script>
+  <script>
+    // Google Ads "Contact" conversion: a click on a Line link or a Copy Line ID button.
+    document.querySelectorAll('a[href^="https://line.me/"], #copyBtn, #copyBtn2').forEach(function (el) {
+      el.addEventListener('click', function () {
+        gtag('event', 'conversion', { send_to: 'AW-776239723/lb02CJur3rsdEOv0kfIC' });
+      });
     });
   </script>
 </body>
